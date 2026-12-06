@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi, I'm Mohcene Hamiche 👋
 
-<!--
-**Espada06/Espada06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Graduate | Aspiring Network & System Administrator
 
-Here are some ideas to get you started:
+📍 Algeria
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science graduate interested in **Networking, Network Administration, and System Administration**. I'm continuously developing my technical knowledge, exploring infrastructure technologies, and building practical skills in IT.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science Graduate
+- 🌐 Interested in computer networks and network infrastructure
+- 🖥️ Exploring Linux and system administration
+- 📚 Continuously learning and improving my technical skills
+- 🚀 Worked on **MOHCEN**, a philanthropic platform developed as part of my Master's thesis
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Programming & Development**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Networking & Systems**
+
+![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 🚀 Featured Project
+
+**[MOHCEN](https://mohcenapp.com/)**
+
+A philanthropic Super-App aggregator developed as part of my Master's thesis.
+
+- Connecting individuals with charitable initiatives.
+- Facilitating donations and crowdfunding.
+- Supporting peer-to-peer item exchange.
+- Integrating technology to improve philanthropic services.
+
+🌐 Website: [mohcenapp.com](https://mohcenapp.com/)
+
+---
+
+### 🎯 Areas of Interest
+
+- Network Administration
+- Network Infrastructure
+- System Administration
+- Linux Administration
+- IT Infrastructure
+
+---
+
+### 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohcen-abderrahmane-hamiche-a612902b9/)
+
+📧 **Email:** [hamichemohcen@gmail.com](mailto:hamichemohcen@gmail.com)
+
+---
+
+*Always learning. Always improving.*
