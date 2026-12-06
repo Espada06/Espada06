@@ -1,8 +1,17 @@
-# Hi, I'm Mohcen 
+# Hi, I'm Mohcen 👋
 
 ### Computer Science Graduate | Aspiring Network & System Administrator
 
 📍 Algeria
+
+---
+
+### 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohcen-abderrahmane-hamiche-a612902b9/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hamichemohcen@gmail.com)
+
+---
 
 I'm a Computer Science graduate interested in **Networking, Network Administration, and System Administration**. I'm continuously developing my technical knowledge, exploring infrastructure technologies, and building practical skills in IT.
 
@@ -14,7 +23,7 @@ I'm a Computer Science graduate interested in **Networking, Network Administrati
 - 🌐 Interested in computer networks and network infrastructure
 - 🖥️ Exploring Linux and system administration
 - 📚 Continuously learning and improving my technical skills
-- 🚀 Worked on **MOHCEN** as a Co-Founder, a philanthropic platform developed as part of my Master's thesis
+- 🚀 Worked on **MOHCEN**, a philanthropic platform developed as part of my Master's thesis
 
 ---
 
@@ -56,14 +65,6 @@ A philanthropic Super-App aggregator developed as part of my Master's thesis.
 - System Administration
 - Linux Administration
 - IT Infrastructure
-
----
-
-### 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohcen-abderrahmane-hamiche-a612902b9/)
-
-📧 **Email:** [hamichemohcen@gmail.com](mailto:hamichemohcen@gmail.com)
 
 ---
 
