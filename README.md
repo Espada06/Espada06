@@ -14,7 +14,7 @@ I'm a Computer Science graduate interested in **Networking, Network Administrati
 - 🌐 Interested in computer networks and network infrastructure
 - 🖥️ Exploring Linux and system administration
 - 📚 Continuously learning and improving my technical skills
-- 🚀 Worked on **MOHCEN** as a CO-Founder, a philanthropic platform developed as part of my Master's thesis
+- 🚀 Worked on **MOHCEN** as a Co-Founder, a philanthropic platform developed as part of my Master's thesis
 
 ---
 
